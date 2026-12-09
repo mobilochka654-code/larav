@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/Admin/Herd/larav",
+  "configFile": null,
+  "mode": "development",
+  "pid": 23940,
+  "startTime": "win32:639324338245163403",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
